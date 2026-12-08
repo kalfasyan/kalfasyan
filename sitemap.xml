@@ -2,5 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kalfasyan.github.io/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://kalfasyan.github.io/citycore/</loc>
+  </url>
+  <url>
+    <loc>https://kalfasyan.github.io/eu-civ/</loc>
+  </url>
+  <url>
+    <loc>https://kalfasyan.github.io/vresto/</loc>
+  </url>
+  <url>
+    <loc>https://kalfasyan.github.io/plakakia/</loc>
   </url>
 </urlset>

@@ -23,7 +23,7 @@ python3 -m http.server 8000
 
 - All editing happens here. Never edit the `kalfasyan.github.io` repo directly; every publish overwrites it.
 - A new top-level file or folder that needs to go live must be added to both the `cp` line and the `paths:` trigger, or it won't be published. Examples are a separate `css/` dir, a Google verification file or a `CNAME` file.
-- `robots.txt` points crawlers at `sitemap.xml`. If you add another page to the site, add it to the sitemap as well.
+- `robots.txt` points crawlers at `sitemap.xml`. If you add another page to the site, add it to the sitemap as well. The sitemap also lists the project sites served under this host (`/citycore/`, `/eu-civ/`, `/vresto/`, `/plakakia/`); always use the trailing-slash URL, because the slashless one is a 301 that Search Console reports as "Page with redirect".
 - Google Search Console keeps checking ownership through the `google-site-verification` meta tag in `<head>` and the `google56cf7b978acf8a15.html` file. Don't remove either of them.
 - This repo's own GitHub Pages site also serves the page at `/kalfasyan/`. The first `<script>` in `<head>` redirects that URL to the root site. It only fires on the `kalfasyan.github.io` hostname, so local previews are unaffected.
 
@@ -33,7 +33,7 @@ The page is a single self-contained file with no frameworks. The only external r
 
 1. `<head>`: SEO, Open Graph and JSON-LD `Person` metadata, all with absolute `https://kalfasyan.github.io/` URLs; the pre-paint theme script; and one inline `<style>` block organized by `/* ── SECTION ── */` banners.
 2. An inline **SVG icon sprite** (`<symbol id="i-…">`). Use an icon with `<svg class="ico" aria-hidden="true"><use href="#i-name"/></svg>`. Stroke icons (Lucide-style) need nothing extra; filled brand logos (GitHub, LinkedIn, etc.) need `class="ico ico-fill"`. To add an icon, add a `<symbol>` to the sprite.
-3. Nav, hero, then `<main>` with sections `#about`, `#experience`, `#work` (which includes `#open-source`), `#skills`, `#publications`, `#education`, `#community`, `#contact`.
+3. Nav, hero, then `<main>` with sections `#about`, `#experience`, `#work` (professional work: CORSA, LCFM, KU Leuven insect systems, Atlantis), `#projects` (side projects: `#citycore`, `#selfhostit`, then `#open-source` demos and tools), `#skills`, `#publications`, `#education`, `#community`, `#contact`.
 4. One inline `<script>` IIFE at the end, written in ES5 (`var`, `function`, no modules). Keep new JS in the same style.
 
 ### Styling conventions
@@ -62,7 +62,7 @@ When something changes, grep for and update all of these:
 
 - **Years of experience** ("11"/"Eleven"): `<title>`, meta description, the hero stat, the About text and the Experience heading.
 - **Publication counts** ("9", "5 as first author", "6 on computer or biological vision", "Nine", "Six"): the hero stat, the Publications heading and sub-heading, the filter chips, the README and the CV.
-- **Footer**: "© 2026" and "Last updated November 2026".
+- **Footer**: "© 2026" and "Last updated December 2026".
 - **CV PDF**: `docs/Kalfas_Ioannis_Resume.pdf` is linked from the nav, the hero and the Contact section. To keep those links valid, replace the file in place. Its source is `cv/resume.html` (not published); edit that and rebuild the PDF with `node cv/build.js` (Playwright + Chromium). Keep it to two pages.
 
 ## Positioning
@@ -72,5 +72,5 @@ All three (README, site, CV) present Ioannis as a **computer vision engineer**: 
 ## Legacy / unused files
 
 - `assets/` holds the old HTML5 UP "Prologue" template (Sass, jQuery, Font Awesome). Nothing has referenced it since commit `74eae06`, and the deploy workflow doesn't publish it. Don't link to it from `index.html`. `LICENSE.txt` (CC BY 3.0) came with that template.
-- `index.html` uses only `atlantis_logo.png`, `code_for_earth_final.jpg`, `flytrap.png`, `pbox.png`, `profile_pic.jpg`, `sticky.png`, `vinci_hackathon.jpg` and `wbt_freq.png` from `images/`. The other images are leftovers, but they are still published because the workflow copies the whole directory. Anything in `docs/` gets published and can be indexed by Google, so keep only the current CV there.
+- `index.html` uses only `atlantis_logo.png`, `citycore.jpg`, `code_for_earth_final.jpg`, `eu_civ.jpg`, `spektrify.jpg`, `flytrap.png`, `pbox.png`, `profile_pic.jpg`, `sticky.png`, `vinci_hackathon.jpg` and `wbt_freq.png` from `images/`. The other images are leftovers, but they are still published because the workflow copies the whole directory. Anything in `docs/` gets published and can be indexed by Google, so keep only the current CV there.
 - `.kilo/` contains Kilo Code agent worktrees. It is ignored via `.git/info/exclude`, so it is not part of the repo.

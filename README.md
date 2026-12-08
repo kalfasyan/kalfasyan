@@ -1,160 +1,111 @@
-# 👁️ Computer Vision Engineer & Research Scientist
+# 👁️ Ioannis Kalfas · Computer Vision Engineer
 
-> *Teaching machines to see: from neurons, to insects, to satellites*
+> *Teaching machines to see: from neurons, to insects, to satellites.*
 
-*For my full CV, see my [portfolio page](https://kalfasyan.github.io) or my [linktree](https://linktr.ee/kalfasyan) for a summary of links to my other online profiles.*  
+[![Portfolio](https://img.shields.io/badge/Portfolio-kalfasyan.github.io-0a6c86?style=flat-square)](https://kalfasyan.github.io)
+[![CV](https://img.shields.io/badge/CV-PDF-0a6c86?style=flat-square)](https://kalfasyan.github.io/docs/Kalfas_Ioannis_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kalfasyan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalfasyan/)
+[![Google Scholar](https://img.shields.io/badge/Scholar-9_papers-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=WXHakDkAAAAJ&hl=en)
+[![Bluesky](https://img.shields.io/badge/Bluesky-kalfasyan-1185FE?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/kalfasyan.bsky.social)
 
-## 🎯 About Me
+I'm a **computer vision engineer and PhD** with **11 years of experience** building deep vision models and the systems that run them: classification, detection, segmentation and neural image compression, deployed in the cloud, on the edge and on embedded hardware. I started in **vision neuroscience**, then applied vision to industry, to **field cameras** for insect monitoring, and now to **satellite imagery**. I care about shipping: deployment, MLOps and DevOps have been part of every role.
 
-I'm a **computer vision engineer and PhD** with **11 years of experience** building deep vision models and the systems that run them: image classification, object detection, semantic segmentation and neural image compression, deployed in the cloud, on the edge and on embedded hardware.
+- 🛰️ **Now:** R&D Engineer at [VITO Remote Sensing](https://remotesensing.vito.be/), compressing satellite images on the edge with [CORSA](https://blog.vito.be/remotesensing/democratising-eo-intelligence-corsa-and-major-tom-now-live-on-terrascope) (VQ-VAE) and building MLOps tools for GPU clusters
+- 🗺️ **Before that:** cloud segmentation and global 10 m land-cover maps for the Copernicus [LCFM](https://land.copernicus.eu/en/news/lcfm-a-new-chapter-in-global-land-cover-monitoring) project (€11M)
+- 🌊 **2026:** [ECMWF Code for Earth](https://codeforearth.ecmwf.int) with [Project Atlantis](https://github.com/opageo/atlantis), an ML-ready flood-observation archive
+- ⛏️ **Building in my own time:** [CityCore](https://github.com/kalfasyan/citycore) and [selfhostit](https://selfhostit.org/)
 
-I started in **vision science**, comparing deep CNNs with how neurons in the primate visual cortex represent shape. Since then I've applied computer vision to industry, to **field imaging systems** for insect monitoring, and to **satellite imagery** for global land-cover mapping and on-board compression. Earth observation, agri-food and industry are the domains I work in, and **time-series and sensor signals** (optical wingbeats, predictive maintenance) are a strong supporting skill.
+## ✨ Featured projects
 
-### 🚢 Not just research: I ship
-I care about deploying what I build. Deployment, MLOps, DevOps and Git workflows have been part of every role since my first industry job:
+### ⛏️ [CityCore](https://github.com/kalfasyan/citycore): drill a core sample of any city
 
-| Where | What I deployed and ran |
-|:--|:--|
-| 🚀 **Faktion** (2017–18) | End-to-end ML for industrial clients, with standardized feature-extraction and data-preparation workflows reused across projects |
-| 🐞 **PhD, KU Leuven** (2018–22) | Deep-learning models on Raspberry Pi field devices (PhotoBox, flying-insect trap), connected to an AWS-hosted API built with FastAPI and Docker |
-| 🐞 **Postdoc, KU Leuven** (2022–24) | An AWS-hosted image-classification, annotation and model-serving platform used by external companies; led the move to shared Git infrastructure across research teams; multi-terabyte data management on ManGO |
-| 🛰️ **VITO** (2024–) | Operationalized global land-cover models: inference across local, AWS and openEO, Spark/Hadoop pipelines, MLflow integration, package maintenance, output validation; now building MLOps tools for experiment tracking and GPU-cluster jobs |
-| 🏠 **Side projects** | [selfhostit](https://github.com/selfhostit): signed multi-arch Docker images, automated releases, a one-line installer with auto-updates, nightly backups, CI security scans · [desto](https://github.com/kalfasyan/desto): job dashboard and CLI |
+**All of a city's public data in one friendly map for the people who live there.** Click any spot and drill down: weather above it, what's built on it, the rules on paper, floods and soil below it, and the nearest toilet, playground or bus stop within a 15-minute walk. Live for Leuven, in English, Dutch and French, with no account and no tracking.
 
-### 🧭 My professional journey
-*One thread across 11 years: computer vision, applied to a new kind of image at each step. Full details under Background below.*
+<a href="https://kalfasyan.github.io/citycore/"><img src="images/citycore.jpg" alt="The CityCore cityScore map over Leuven" width="640"></a>
 
-| Years | Vision domain | Role & highlights |
-|:--|:--|:--|
-| 2015–2017 | 🧠 **Biological vision**<br><sub>Vision neuroscience</sub> | **Doctoral Researcher**, KU Leuven neurophysiology lab · Deep CNNs as models of the primate visual cortex; predicting neuronal responses to images from CNN features |
-| 2017–2018 | 🚀 **Industrial vision**<br><sub>Applied solutions</sub> | **Data Scientist**, Faktion · Computer vision for industrial clients (won a hackathon with video activity recognition), plus predictive maintenance on sensor data |
-| 2018–2024 | 🐞 **Field & agri-food imaging**<br><sub>Edge devices</sub> | **PhD + Postdoc**, KU Leuven · Insect detection and classification from images and optical signals on Raspberry Pi devices, served through a production AWS platform; hyperspectral imaging |
-| 2024– | 🛰️ **Satellite imagery**<br><sub>Earth observation</sub> | **R&D Engineer**, VITO · Cloud segmentation and global 10 m land-cover mapping for Copernicus (2024–26), now neural image compression (VQ-VAE) for edge and onboard hardware (2026–) |
+- 🎯 **cityScore:** a 0–100 score for any spot, weighted by what matters to you · 🧭 **My routes:** walks, hikes and rides with climb profiles and GPX
+- 🌍 **Any city:** a city is one config file · 🧰 the same data as JSON from a Node library and CLI
+- Built on OpenStreetMap, Copernicus, ESA WorldCover, Open-Meteo, Leaflet and Valhalla
 
-## 🌍 Current & Recent Work
-
-### 🛰️ R&D Engineer at [VITO Remote Sensing](https://remotesensing.vito.be/) (2024–present)
-
-At VITO I build deep vision models for satellite imagery and the pipelines that run them at planetary scale. It is one continuous role in the Remote Sensing unit, with two workstreams so far.
-
-**Now: efficient vision on the edge (2026–).** In the AGES (Applied GeoAI and Edge Solutions) team I optimize VITO's [CORSA model](https://blog.vito.be/remotesensing/democratising-eo-intelligence-corsa-and-major-tom-now-live-on-terrascope), a lightweight VQ-VAE that compresses satellite images on edge devices, trading model footprint against spatial and spectral fidelity. In parallel, I design custom MLOps tools for experiment tracking and on-prem GPU cluster job management.
-```
-📡 Satellite Images → 🔄 CORSA Compression (Edge) → 🖥️ On-Prem GPU Cluster
-↳ 🔧 MLOps Tools: Experiment Tracking & Job Management
-```
-**Before: segmentation for global land cover (2024–2026).** In the team behind the [ESA WorldCover products](https://esa-worldcover.org/en), I developed AI models for the EU's Copernicus **[Land Cover and Forest Monitoring (LCFM)](https://land.copernicus.eu/en/news/lcfm-a-new-chapter-in-global-land-cover-monitoring)** project (**€11M budget**). I built multi-stage pipelines to process satellite data, producing global land cover maps at **10m resolution—ten times sharper than before**. My focus was on **cloud segmentation** models that identify usable observations, maintaining code repositories, and deploying the **classification models** that generate annual land cover maps, **directly supporting EU environmental policy and climate monitoring**.  
-
-```
-🛰️ Satellite Data → ☁️ AI Cloud Detection → 📊 Quality Composites → 🗺️ Global Land Cover Maps
-                                    10m Resolution • Annual Updates • Planetary Scale
-```  
-
-### 🌊 ECMWF Code for Earth 2026
-
-In the summer of 2026 I took part in [ECMWF Code for Earth](https://codeforearth.ecmwf.int), an innovation programme in which developer teams work with ECMWF mentors on open-source Earth-science software. Together with [Stylianos Lagaras](https://github.com/opageo), I worked on a **scalable STAC/Zarr pipeline for ML-ready, multi-source flood inundation observations**. The coding phase ran from May to August 2026.
-
-#### <img src="https://github.com/opageo/atlantis/raw/main/docs/assets/logo.png" alt="Atlantis logo" height="30" align="absmiddle"> [Project Atlantis](https://github.com/opageo/atlantis)
-<details>
-<summary><strong>🌊 Project details & mentors</strong></summary>
-
-ML-ready archive of satellite-derived flood inundation observations
-
-* Harmonises flood observations from **VIIRS** (optical), **MODIS** (optical) and **GFM** (Sentinel-1 SAR) onto a common 1-arcmin grid.
-* Offers a CLI, a Python API and a consolidated **Zarr/STAC archive** for ML workflows, with a worked example on the 2024 Valencia floods.
-
-🙏 **Mentors**, with thanks for their guidance throughout:
-
-* [Gianpaolo Balsamo](https://github.com/gpbalsamo) (ECMWF, ERA5 and land-surface modelling)
-* [Calum Baugh](https://github.com/calumbaugh) (ECMWF, hydrology)
-* [Kenza Tazi](https://github.com/kenzaxtazi) (ECMWF, ML)
-* [Andreas Grafberger](https://github.com/andreas-grafberger) (ECMWF, DevOps)
-
-```
-🛰️ VIIRS + MODIS + GFM → 🧮 Harmonised 1-arcmin grid → 🗄️ Zarr/STAC archive → 🤖 ML-ready flood data
-```
-
-</details>
+[**▶ Open the Leuven map**](https://kalfasyan.github.io/citycore/) · [One-minute trailer](https://kalfasyan.github.io/citycore/trailer.html) · [Bring it to your city](https://github.com/kalfasyan/citycore/blob/main/docs/NEW-CITY.md)
 
 ### 🏠 [selfhostit](https://selfhostit.org/): small apps you run at home
 
-Outside my day job, I build **[selfhostit](https://github.com/selfhostit)**, a growing family of free, MIT-licensed apps for everyday household life that run on **your own hardware**, from a Raspberry Pi to a NAS. No subscriptions, no cloud accounts, no tracking: *your data never leaves the house.* It's where I get to own the whole stack, from product design and UX to backend, security and release engineering.
+A family of free, MIT-licensed household apps that run on **your own hardware**, from a Raspberry Pi to a NAS: no subscriptions, no cloud accounts, no tracking. I own the whole stack, from product design to release engineering.
 
 | App | What it does |
 |:--|:--|
-| 💸 **[Splitwiz](https://github.com/selfhostit/splitwiz)** | Split shared costs with a partner or roommate, with CSV import |
-| 🗳️ **[should-we](https://github.com/selfhostit/should-we)** | Pick one option together: everyone weighs what matters and you get one ranking |
-| 🌸 **[Flowy](https://github.com/selfhostit/flowy)** | A private period and cycle tracker with predictions and reminders, works offline |
-| 🥗 **[Troye](https://github.com/selfhostit/troye)** | A private calorie and weight tracker; food photos are read by a vision model on your own GPU |
-| 🛒 **[Shoppa](https://github.com/selfhostit/shoppa)** | A shared household shopping list with barcode scanning and Open Food Facts, works offline in the shop |
-| 📅 **[Calio](https://github.com/selfhostit/calio)** | One household calendar for plans, pet sitting and trips, subscribable from Apple, Google or Outlook |
+| 💸 [Splitwiz](https://github.com/selfhostit/splitwiz) | Split shared costs with a partner or roommate |
+| 🗳️ [should-we](https://github.com/selfhostit/should-we) | Weigh options together and get one ranking |
+| 🌸 [Flowy](https://github.com/selfhostit/flowy) | Private period and cycle tracker, works offline |
+| 🥗 [Troye](https://github.com/selfhostit/troye) | Calorie tracker; food photos read by a vision model on your own GPU |
+| 🛒 [Shoppa](https://github.com/selfhostit/shoppa) | Shared shopping list with barcode scanning |
+| 📅 [Calio](https://github.com/selfhostit/calio) | One household calendar, subscribable from any calendar app |
 
 <details>
 <summary><strong>🧱 How it's built</strong></summary>
 
-* Every app grows from **[plasto](https://github.com/selfhostit/plasto)**, an open template I wrote with sign-in, a database, realtime sync, push notifications, scheduled jobs, nightly backups and a phone-installable web app already in place (**Go · PocketBase · Svelte 5 · Tailwind**, plus Python workers for ML).
-* A **one-line installer** sets up Docker, installs pinned, checksummed releases and keeps them updated. Images ship for **amd64, arm64 and armv7**, so a Raspberry Pi 3 is enough.
-* **Secure by default:** apps listen on localhost behind Tailscale or a reverse proxy, run unprivileged on a read-only filesystem, and are scanned with CodeQL, govulncheck, Grype and gitleaks, with signed build attestations.
-
-```
-🧩 plasto template → 📱 Household app → 🐳 Signed multi-arch images → 🏠 One-line install at home
-```
+* Every app grows from **[plasto](https://github.com/selfhostit/plasto)**, my open template with sign-in, a database, realtime sync, push notifications, scheduled jobs, nightly backups and an installable web app (**Go · PocketBase · Svelte 5 · Tailwind**, plus Python workers for ML).
+* A **one-line installer** sets up Docker, installs pinned, checksummed releases and keeps them updated. Images ship for **amd64, arm64 and armv7**.
+* **Secure by default:** localhost behind Tailscale or a reverse proxy, unprivileged on a read-only filesystem, scanned with CodeQL, govulncheck, Grype and gitleaks, with signed build attestations.
 
 </details>
 
-## 🌐 Open Source Projects
-Keywords: *Computer Vision, Hyperspectral Imaging, Image Processing, Satellite Data, Edge AI, CLI Tools, Web Development, DevOps, Python, Flask, NiceGUI, Solara, Streamlit*
+### 🔬 Interactive demos
 
-**[`spektrify`](https://github.com/kalfasyan/spektrify)** - Browser viewer for multispectral and hyperspectral cubes · [online demo](https://spektrify.vercel.app)  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/spektrify?style=flat-square&logo=github)
-- Scrub through bands, compare spectra, view the cube in 3D, run preprocessing (calibration, destriping, band alignment) and find sensor artefacts, with interactive lessons on spectral imaging.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://spektrify.vercel.app"><img src="images/spektrify.jpg" alt="spektrify viewer"></a><br><b><a href="https://github.com/kalfasyan/spektrify">spektrify</a></b> · browser viewer for multispectral and hyperspectral cubes: bands, spectra, 3D, preprocessing · <a href="https://spektrify.vercel.app">demo</a></td>
+<td width="50%" valign="top"><a href="https://kalfasyan.github.io/eu-civ/"><img src="images/eu_civ.jpg" alt="EU Civ map"></a><br><b><a href="https://github.com/kalfasyan/eu-civ">eu-civ</a></b> · Europe as a Civilization-style hex map from real public data (325 cities, Eurostat, ESA WorldCover) · <a href="https://kalfasyan.github.io/eu-civ/">live map</a></td>
+</tr>
+</table>
 
-<a href="https://spektrify.vercel.app"><img src="images/spektrify.jpg" alt="spektrify viewer" width="640"></a>
+## 🧰 Tools I maintain
 
-**[`eu-civ`](https://github.com/kalfasyan/eu-civ)** - Europe as a Civilization-style hex map built from real public data · [live map](https://kalfasyan.github.io/eu-civ/)  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/eu-civ?style=flat-square&logo=github)
-- The EU plus the UK, Switzerland, Norway, Türkiye and the Western Balkans: 325 cities, terrain from elevation and ESA WorldCover, yields from Eurostat and the ONS (jobs, GDP, R&D). An EU adaptation of Andrej Karpathy's [usaciv](https://github.com/karpathy/usaciv) with a new Python data pipeline.
+| Tool | What it does | ⭐ |
+|:--|:--|:--|
+| [**desto**](https://github.com/kalfasyan/desto) | Web dashboard and CLI for running and scheduling scripts in tmux sessions | ![](https://img.shields.io/github/stars/kalfasyan/desto?style=flat-square&label=) |
+| [**vresto**](https://github.com/kalfasyan/vresto) | Copernicus Sentinel browser: map search, OData/STAC, band views, CLI and Python API | ![](https://img.shields.io/github/stars/kalfasyan/vresto?style=flat-square&label=) |
+| [**plakakia**](https://github.com/kalfasyan/plakakia) | Fast image tiling for object-detection and segmentation datasets | ![](https://img.shields.io/github/stars/kalfasyan/plakakia?style=flat-square&label=) |
+| [**filoma**](https://github.com/kalfasyan/filoma) | Profile and validate large file and image datasets before ML pre-processing | ![](https://img.shields.io/github/stars/kalfasyan/filoma?style=flat-square&label=) |
+| [**Home Surveillance**](https://github.com/kalfasyan/Home_Surveillance_with_Python) | Motion detection on a Raspberry Pi with OpenCV, Flask streaming and alerts | ![](https://img.shields.io/github/stars/kalfasyan/Home_Surveillance_with_Python?style=flat-square&label=) |
 
-<a href="https://kalfasyan.github.io/eu-civ/"><img src="images/eu_civ.jpg" alt="EU Civ map" width="640"></a>
+## 🧭 Career at a glance
 
-**[`desto`](https://github.com/kalfasyan/desto)** - Web dashboard and CLI for managing scripts in tmux sessions  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/desto?style=flat-square&logo=github)  
-- Full-stack web application with real-time system monitoring, live log viewing, script scheduling, and both web interface and command-line functionality.  
+*One thread: computer vision, applied to a new kind of image at each step.*
 
-**[`vresto`](https://github.com/kalfasyan/vresto)** - Python interface for Copernicus Sentinel data discovery  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/vresto?style=flat-square&logo=github)
-- Elegant interface featuring an interactive map for visual searching and high-resolution band visualization.
-- Supports dual backends (OData/STAC), granular download management, and a professional CLI/API for programmatic satellite data retrieval.  
+| Years | Vision domain | Role & highlights |
+|:--|:--|:--|
+| 2024– | 🛰️ **Satellite imagery** | **R&D Engineer**, VITO · Cloud segmentation and global 10 m land cover for Copernicus (2024–26), now neural image compression (VQ-VAE) for edge and on-board hardware (2026–) |
+| 2018–2024 | 🐞 **Field & agri-food imaging** | **PhD + Postdoc**, KU Leuven · Insect detection and classification from images and optical signals on Raspberry Pi devices, served through a production AWS platform; hyperspectral imaging |
+| 2017–2018 | 🚀 **Industrial vision** | **Data Scientist**, Faktion · Computer vision for industrial clients (hackathon win with video activity recognition), predictive maintenance on sensor data |
+| 2015–2017 | 🧠 **Biological vision** | **Doctoral Researcher**, KU Leuven · Deep CNNs as models of the primate visual cortex |
 
-**[`filoma`](https://github.com/kalfasyan/filoma)** - File organization & management automation  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/filoma?style=flat-square&logo=github)
-- Intelligent system designed to categorize and clean up large-scale research datasets based on metadata and content.
-- Optimizes pre-processing workflows for ML environments by streamlining directory structures.
+<details>
+<summary><strong>🚢 Not just research: what I deployed and ran in each role</strong></summary>
 
-**[`plakakia`](https://github.com/kalfasyan/plakakia)** - Python image tiling library for computer vision tasks  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/plakakia?style=flat-square&logo=github)  
-- High-performance image tiling tool for object detection and segmentation, utilizing multiprocessing and numpy for efficient processing.
+| Where | What I deployed and ran |
+|:--|:--|
+| 🛰️ **VITO** (2024–) | Global land-cover models in operation: inference across local, AWS and openEO, Spark/Hadoop pipelines, MLflow, package maintenance, output validation; now MLOps tools for experiment tracking and GPU-cluster jobs |
+| 🐞 **Postdoc, KU Leuven** (2022–24) | An AWS-hosted image-classification, annotation and model-serving platform used by external companies; shared Git infrastructure across research teams; multi-terabyte data management |
+| 🐞 **PhD, KU Leuven** (2018–22) | Deep-learning models on Raspberry Pi field devices (PhotoBox, flying-insect trap), connected to an AWS API built with FastAPI and Docker |
+| 🚀 **Faktion** (2017–18) | End-to-end ML for industrial clients, with reusable feature-extraction and data-preparation workflows |
+| 🏠 **Side projects** | CityCore (static site, offline test suite, data refresh jobs) · selfhostit (signed multi-arch images, automated releases, one-line installer, CI security scans) · desto |
 
-**[`Home_Surveillance_with_Python`](https://github.com/kalfasyan/Home_Surveillance_with_Python)** - Motion detection surveillance system  
-![GitHub stars](https://img.shields.io/github/stars/kalfasyan/Home_Surveillance_with_Python?style=flat-square&logo=github)
-- End-to-end Edge AI product featuring real-time motion analysis on Raspberry Pi with cloud-notified alerts.
+</details>
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
 
-**Computer vision:** Semantic Segmentation • Image Classification • Object Detection (YOLO) • Neural Image Compression (VQ-VAE) • Video Activity Recognition • Multispectral & Hyperspectral Imaging • OpenCV  
-**Earth observation:** Sentinel Data • Cloud Screening • Land-Cover Mapping • SAR & Optical EO • openEO • Zarr/STAC  
-**Signals & time series:** Optical Sensor Signals • Predictive Maintenance • Signal Processing  
-**MLOps & data:** PyTorch • MLflow • Experiment Tracking • Model Validation • Hydra • Pydantic • Spark • Hadoop • xarray  
-**DevOps:** Docker • Git Workflows • CI/CD & Release Automation • AWS • FastAPI • Linux • On-prem GPU Clusters  
-**Web GUIs:** Streamlit • Solara • NiceGUI  
-**Self-hosting & web apps:** Go • PocketBase • Svelte • Tailwind • PWAs • Multi-arch Docker • Tailscale  
+**Computer vision:** segmentation · classification · detection (YOLO) · neural image compression (VQ-VAE) · multispectral & hyperspectral · OpenCV  
+**Earth observation:** Sentinel · cloud screening · land-cover mapping · SAR & optical · openEO · Zarr/STAC  
+**MLOps & data:** PyTorch · MLflow · Hydra · Pydantic · Spark · Hadoop · xarray  
+**DevOps & web:** Docker · CI/CD · AWS · FastAPI · Linux · GPU clusters · Go · PocketBase · Svelte · JavaScript · Leaflet  
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,pytorch,github,sklearn,opencv,fastapi,go,svelte,tailwind,docker,ubuntu,linux,bash,vscode,aws,anaconda,raspberrypi" />
+    <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,docker,aws,linux,bash,go,svelte,tailwind,js,github,raspberrypi" />
   </a>
 </p>
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) 
 
 ## 🗂️ Background
 
@@ -169,6 +120,15 @@ One role in VITO's Remote Sensing unit, building deep vision models for satellit
 - **Global land cover (WorldCover & LCFM team, 2024–2026):** Developed cloud segmentation and land-cover classification models for the Copernicus [LCFM project](https://remotesensing.vito.be/services/copernicus-lcfm), producing annual global maps at 10 m
 - Built distributed pipelines for multispectral satellite data with Hadoop, Spark and AWS, and inference workflows across local, AWS and openEO environments
 - Contribute to EU Commission projects for sustainable development and climate change mitigation
+
+</details>
+
+<details>
+<summary><strong>🌊 Project Atlantis at ECMWF Code for Earth</strong> <em>(with <a href="https://github.com/opageo">Stylianos Lagaras</a>; May–Aug 2026)</em></summary>
+
+A scalable STAC/Zarr pipeline for ML-ready, multi-source flood inundation observations: harmonises **VIIRS**, **MODIS** (optical) and **GFM** (Sentinel-1 SAR) onto a common 1-arcmin grid, with a CLI, a Python API and a consolidated Zarr/STAC archive, plus a worked example on the 2024 Valencia floods. [Repository](https://github.com/opageo/atlantis)
+
+🙏 **Mentors**, with thanks: [Gianpaolo Balsamo](https://github.com/gpbalsamo) (ERA5 and land-surface modelling), [Calum Baugh](https://github.com/calumbaugh) (hydrology), [Kenza Tazi](https://github.com/kenzaxtazi) (ML), [Andreas Grafberger](https://github.com/andreas-grafberger) (DevOps), all at ECMWF.
 
 </details>
 
