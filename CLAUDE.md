@@ -53,6 +53,7 @@ The page is a single self-contained file with no frameworks. The only external r
   - Consecutive roles at one workplace share a row: the KU Leuven PhD and postdoc are two `.gantt-bar.gantt-seg` spans (the second also `.alt`, lighter), each with its own `.gantt-label`, and each span sets its own `--l`/`--w`.
 - **Role durations**: `<span class="dur" data-start="YYYY-MM" data-end="YYYY-MM">` is filled with text like "2 yrs 3 mos" by JS. Omit `data-end` for an ongoing role. The visible "Mar 2024 – Present" date text sits beside it and is static.
 - **Publications**: each `li.pub` has space-separated `data-tags` (`vision`, `agri`, `neuro`, `first`) that drive the filter chips. `vision` marks papers on computer or biological vision. The list is ordered newest first. The counts in the chips' `<span>`s are **hard-coded**, so update them when adding a paper.
+- **Hero highlights** (`ul.highlights` under the hero): four `.hl` cards, each coloured by a career-area `--c` to match the Gantt legend.
 - **Hero photo carousel**: `#heroSlides` holds one `.hero-slide` per photo (image plus `.hero-cap` caption); `#heroDots` needs one `.hero-dot` button per slide, in the same order. Only the first slide is visible without JS; the others carry `hidden`. Photos are 4:5 portrait (560×700) JPEGs.
 - **GitHub stars**: on `.stars[data-repo="owner/name"]`, the number in the markup is a fallback that JS replaces with the live count.
 
@@ -60,8 +61,8 @@ The page is a single self-contained file with no frameworks. The only external r
 
 When something changes, grep for and update all of these:
 
-- **Years of experience** ("11"/"Eleven"): `<title>`, meta description, the hero stat, the About text and the Experience heading.
-- **Publication counts** ("9", "5 as first author", "6 on computer or biological vision", "Nine", "Six"): the hero stat, the Publications heading and sub-heading, the filter chips, the README and the CV.
+- **Years of experience** ("11"/"Eleven"): `<title>`, meta description, the About text and the Experience heading.
+- **Publication counts** ("9", "5 as first author", "6 on computer or biological vision", "Nine", "Six"): the "Research" hero highlight, the Publications heading and sub-heading, the filter chips, the README and the CV.
 - **Footer**: "© 2026" and "Last updated December 2026".
 - **CV PDF**: `docs/Kalfas_Ioannis_Resume.pdf` is linked from the nav, the hero and the Contact section. To keep those links valid, replace the file in place. Its source is `cv/resume.html` (not published); edit that and rebuild the PDF with `node cv/build.js` (Playwright + Chromium). Keep it to two pages.
 
