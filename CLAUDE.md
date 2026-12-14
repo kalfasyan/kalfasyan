@@ -61,7 +61,7 @@ The page is a single self-contained file with no frameworks. The only external r
 
 When something changes, grep for and update all of these:
 
-- **Years of experience** ("11"/"Eleven"): `<title>`, meta description, the About text and the Experience heading.
+- **Years of experience** ("11"/"Eleven"): `<title>`, meta description, the hero subtitle, the About text and the Experience heading.
 - **Publication counts** ("9", "5 as first author", "6 on computer or biological vision", "Nine", "Six"): the "Research" hero highlight, the Publications heading and sub-heading, the filter chips, the README and the CV.
 - **Footer**: "© 2026" and "Last updated December 2026".
 - **CV PDF**: `docs/Kalfas_Ioannis_Resume.pdf` is linked from the nav, the hero and the Contact section. To keep those links valid, replace the file in place. Its source is `cv/resume.html` (not published); edit that and rebuild the PDF with `node cv/build.js` (Playwright + Chromium). Keep it to two pages.
