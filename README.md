@@ -8,10 +8,10 @@
 [![Google Scholar](https://img.shields.io/badge/Scholar-9_papers-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=WXHakDkAAAAJ&hl=en)
 [![Bluesky](https://img.shields.io/badge/Bluesky-kalfasyan-1185FE?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/kalfasyan.bsky.social)
 
-I'm a **computer vision engineer and PhD** with **11 years of experience** building deep vision models and the systems that run them: classification, detection, segmentation and neural image compression, deployed in the cloud, on the edge and on embedded hardware. I started in **vision neuroscience**, then applied vision to industry, to **field cameras** for insect monitoring, and now to **satellite imagery**. I care about shipping: deployment, MLOps and DevOps have been part of every role.
+I'm a **computer vision engineer and PhD** with **11 years of experience** building deep vision models and the systems that run them: classification, detection, segmentation and neural image compression, deployed in the cloud, on the edge and on embedded hardware. I started in **vision neuroscience**, then applied vision to industry, to **field cameras** for insect monitoring, to **satellite imagery**, and from January 2027 to **multispectral sensors**. I care about shipping: deployment, MLOps and DevOps have been part of every role.
 
-- 🛰️ **Now:** R&D Engineer at [VITO Remote Sensing](https://remotesensing.vito.be/), compressing satellite images on the edge with [CORSA](https://blog.vito.be/remotesensing/democratising-eo-intelligence-corsa-and-major-tom-now-live-on-terrascope) (VQ-VAE) and building MLOps tools for GPU clusters
-- 🗺️ **Before that:** cloud segmentation and global 10 m land-cover maps for the Copernicus [LCFM](https://land.copernicus.eu/en/news/lcfm-a-new-chapter-in-global-land-cover-monitoring) project (€11M)
+- 🌈 **Next:** Senior Computer Vision Engineer at [Spectricity](https://www.spectricity.com/) from January 2027, working on the image-processing pipeline that combines RGB with miniaturized multispectral sensors
+- 🛰️ **2024–2026:** R&D Engineer at [VITO Remote Sensing](https://remotesensing.vito.be/), compressing satellite images on the edge with [CORSA](https://blog.vito.be/remotesensing/democratising-eo-intelligence-corsa-and-major-tom-now-live-on-terrascope) (VQ-VAE) and building MLOps tools for GPU clusters; before that, cloud segmentation and global 10 m land-cover maps for the Copernicus [LCFM](https://land.copernicus.eu/en/news/lcfm-a-new-chapter-in-global-land-cover-monitoring) project (€11M)
 - 🌊 **2026:** [ECMWF Code for Earth](https://codeforearth.ecmwf.int) with [Project Atlantis](https://github.com/opageo/atlantis), an ML-ready flood-observation archive
 - ⛏️ **Building in my own time:** [CityCore](https://github.com/kalfasyan/citycore) and [selfhostit](https://selfhostit.org/)
 
@@ -76,7 +76,8 @@ A family of free, MIT-licensed household apps that run on **your own hardware**,
 
 | Years | Vision domain | Role & highlights |
 |:--|:--|:--|
-| 2024– | 🛰️ **Satellite imagery** | **R&D Engineer**, VITO · Cloud segmentation and global 10 m land cover for Copernicus (2024–26), now neural image compression (VQ-VAE) for edge and on-board hardware (2026–) |
+| 2027– | 🌈 **Spectral sensing** | **Senior Computer Vision Engineer**, Spectricity · RGB and multispectral image-processing pipelines for miniaturized sensors in consumer and industrial devices |
+| 2024–2026 | 🛰️ **Satellite imagery** | **R&D Engineer**, VITO · Cloud segmentation and global 10 m land cover for Copernicus (2024–26), then neural image compression (VQ-VAE) for edge and on-board hardware (2026) |
 | 2018–2024 | 🐞 **Field & agri-food imaging** | **PhD + Postdoc**, KU Leuven · Insect detection and classification from images and optical signals on Raspberry Pi devices, served through a production AWS platform; hyperspectral imaging |
 | 2017–2018 | 🚀 **Industrial vision** | **Data Scientist**, Faktion · Computer vision for industrial clients (hackathon win with video activity recognition), predictive maintenance on sensor data |
 | 2015–2017 | 🧠 **Biological vision** | **Doctoral Researcher**, KU Leuven · Deep CNNs as models of the primate visual cortex |
@@ -86,7 +87,7 @@ A family of free, MIT-licensed household apps that run on **your own hardware**,
 
 | Where | What I deployed and ran |
 |:--|:--|
-| 🛰️ **VITO** (2024–) | Global land-cover models in operation: inference across local, AWS and openEO, Spark/Hadoop pipelines, MLflow, package maintenance, output validation; now MLOps tools for experiment tracking and GPU-cluster jobs |
+| 🛰️ **VITO** (2024–26) | Global land-cover models in operation: inference across local, AWS and openEO, Spark/Hadoop pipelines, MLflow, package maintenance, output validation; then MLOps tools for experiment tracking and GPU-cluster jobs |
 | 🐞 **Postdoc, KU Leuven** (2022–24) | An AWS-hosted image-classification, annotation and model-serving platform used by external companies; shared Git infrastructure across research teams; multi-terabyte data management |
 | 🐞 **PhD, KU Leuven** (2018–22) | Deep-learning models on Raspberry Pi field devices (PhotoBox, flying-insect trap), connected to an AWS API built with FastAPI and Docker |
 | 🚀 **Faktion** (2017–18) | End-to-end ML for industrial clients, with reusable feature-extraction and data-preparation workflows |
@@ -112,14 +113,25 @@ A family of free, MIT-licensed household apps that run on **your own hardware**,
 ### 💼 Professional Experience
   
 <details>
-<summary><strong>🛰️ Computer Vision for Earth Observation at VITO</strong> <em>(R&D Engineer; 2024–present)</em></summary>
+<summary><strong>🌈 Multispectral Imaging at Spectricity</strong> <em>(Senior Computer Vision Engineer; from January 2027)</em></summary>
+
+Spectricity, an imec spin-off in Mechelen, builds low-cost, miniaturized multispectral sensors for smartphones, wearables and industrial devices. I join the computer vision team as a technical expert for the imaging pipeline:
+
+- Improve the image-processing pipeline that combines RGB with multispectral sensing
+- Combine classical image processing, machine learning and data analysis for calibration, auto-white balance and robustness
+- Technical expert where hardware, software and algorithms meet, and technical contact for customers and partners
+
+</details>
+
+<details>
+<summary><strong>🛰️ Computer Vision for Earth Observation at VITO</strong> <em>(R&D Engineer; 2024–2026)</em></summary>
 
 One role in VITO's Remote Sensing unit, building deep vision models for satellite imagery:
 
-- **Efficient vision on the edge (AGES team, 2026–):** Optimize [CORSA](https://blog.vito.be/remotesensing/democratising-eo-intelligence-corsa-and-major-tom-now-live-on-terrascope), VITO's lightweight VQ-VAE satellite image compression model for edge devices, and design custom MLOps tools for experiment tracking and on-prem GPU cluster job management
+- **Efficient vision on the edge (AGES team, 2026):** Optimized [CORSA](https://blog.vito.be/remotesensing/democratising-eo-intelligence-corsa-and-major-tom-now-live-on-terrascope), VITO's lightweight VQ-VAE satellite image compression model for edge devices, and designed custom MLOps tools for experiment tracking and on-prem GPU cluster job management
 - **Global land cover (WorldCover & LCFM team, 2024–2026):** Developed cloud segmentation and land-cover classification models for the Copernicus [LCFM project](https://remotesensing.vito.be/services/copernicus-lcfm), producing annual global maps at 10 m
 - Built distributed pipelines for multispectral satellite data with Hadoop, Spark and AWS, and inference workflows across local, AWS and openEO environments
-- Contribute to EU Commission projects for sustainable development and climate change mitigation
+- Contributed to EU Commission projects for sustainable development and climate change mitigation
 
 </details>
 

@@ -39,18 +39,19 @@ The page is a single self-contained file with no frameworks. The only external r
 ### Styling conventions
 
 - **Theme tokens are defined three times**: in `:root` (light), in `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) }`, and in `:root[data-theme="dark"]`. A change to a dark value must be made in both dark blocks. The toggle stores `light`/`dark` in `localStorage['theme']`, and the `<head>` script applies it before first paint.
-- **Category colour via `--c`**: the career areas have tokens `--c-neuro`, `--c-industry`, `--c-agri` and `--c-eo`. A container sets `style="--c: var(--c-eo)"`, and descendants (`.org-mark`, `.bullets li::before`, `.gantt-bar`, `.subrole.current`, `.legend li`) read `--c`.
+- **Category colour via `--c`**: the career areas have tokens `--c-neuro`, `--c-industry`, `--c-agri`, `--c-eo` and `--c-spec` (spectral sensing, Spectricity). A container sets `style="--c: var(--c-eo)"`, and descendants (`.org-mark`, `.bullets li::before`, `.gantt-bar`, `.subrole.current`, `.legend li`) read `--c`.
 - **Scroll reveal**: add the `reveal` class to new cards or blocks. They are hidden only when JS has added the `js` class to `<html>` and the user allows motion.
 - Responsive breakpoints are at 1020px, 900px and 640px, and there is an `@media print` block (it hides chrome and un-hides filtered publications).
 - Accessibility conventions: decorative SVGs get `aria-hidden="true"`; external links get `target="_blank" rel="noopener noreferrer"`; motion is gated on `prefers-reduced-motion`.
 
 ### Data-driven bits (edit carefully)
 
-- **Career Gantt chart** (`.gantt` in `#about`): bar and tick positions are hand-computed percentages on an axis that runs from `AXIS_START = 2015.75` across `AXIS_SPAN = 11.25` years (Oct 2015 to Jan 2027). For a date, `t = year + (month − 1)/12`; then `--l = (t_start − 2015.75) / 11.25 × 100%` and `--w = (t_end − t_start) / 11.25 × 100%`. Ticks use the same formula for `--x`.
-  - The `.gantt-row.now` bar gets its width from JS (using its `data-start`), capped so the bar ends before the right edge. After Jan 2027 the bar stops growing. Extending the axis means changing `AXIS_SPAN` in the script **and** recomputing every `--l`, `--w` and `--x` in the markup.
+- **Career Gantt chart** (`.gantt` in `#about`): bar and tick positions are hand-computed percentages on an axis that runs from `AXIS_START = 2015.75` across `AXIS_SPAN = 12.25` years (Oct 2015 to Jan 2028). For a date, `t = year + (month − 1)/12`; then `--l = (t_start − 2015.75) / 12.25 × 100%` and `--w = (t_end − t_start) / 12.25 × 100%`. Ticks use the same formula for `--x`.
+  - The `.gantt-row.now` bar gets its width from JS (using its `data-start`), capped so the bar ends before the right edge. After Jan 2028 the bar stops growing. Extending the axis means changing `AXIS_SPAN` in the script **and** recomputing every `--l`, `--w` and `--x` in the markup.
   - `.end` right-aligns a row's label; use it for bars in the right half of the chart.
   - Rows are listed newest first in the markup, so the chart climbs from bottom left (oldest) to top right (current).
   - Consecutive roles at one workplace share a row: the KU Leuven PhD and postdoc are two `.gantt-bar.gantt-seg` spans (the second also `.alt`, lighter), each with its own `.gantt-label`, and each span sets its own `--l`/`--w`.
+- **Date-switched text**: an element with `data-from="YYYY-MM"` and `data-before="…"` shows the `data-before` text until that month starts, then its own markup text. It is used for the Spectricity start (Jan 2027) in the hero eyebrow and the Experience dates.
 - **Role durations**: `<span class="dur" data-start="YYYY-MM" data-end="YYYY-MM">` is filled with text like "2 yrs 3 mos" by JS. Omit `data-end` for an ongoing role. The visible "Mar 2024 – Present" date text sits beside it and is static.
 - **Publications**: each `li.pub` has space-separated `data-tags` (`vision`, `agri`, `neuro`, `first`) that drive the filter chips. `vision` marks papers on computer or biological vision. The list is ordered newest first. The counts in the chips' `<span>`s are **hard-coded**, so update them when adding a paper.
 - **Hero highlights** (`ul.highlights` under the hero): four `.hl` cards, each coloured by a career-area `--c` to match the Gantt legend.
@@ -68,7 +69,7 @@ When something changes, grep for and update all of these:
 
 ## Positioning
 
-All three (README, site, CV) present Ioannis as a **computer vision engineer**: biological vision → industrial vision → field/agri-food imaging → satellite imagery. Earth observation, agri-food and industry are the application domains; time series and predictive maintenance are supporting strengths. The operational side (deployment, MLOps, DevOps, Git workflows) is emphasized too: see the "From model to production" card in `#about` and the matching README table. VITO is shown as **one continuous role** (Mar 2024–present) with two workstreams (land-cover segmentation 2024–26, edge image compression 2026–), and one bar in the career Gantt chart.
+All three (README, site, CV) present Ioannis as a **computer vision engineer**: biological vision → industrial vision → field/agri-food imaging → satellite imagery → spectral sensing. Earth observation, agri-food and industry are the application domains; time series and predictive maintenance are supporting strengths. The operational side (deployment, MLOps, DevOps, Git workflows) is emphasized too: see the "From model to production" card in `#about` and the matching README table. From **January 2027** he is Senior Computer Vision Engineer at **Spectricity** (Mechelen; imec spin-off building miniaturized multispectral sensors), working on RGB + multispectral image-processing pipelines; it has its own `--c-spec` colour and the current (`.now`) bar in the Gantt chart. VITO is shown as **one continuous role** (Mar 2024–Dec 2026) with two workstreams (land-cover segmentation 2024–26, edge image compression 2026), and one bar in the career Gantt chart.
 
 ## Legacy / unused files
 
