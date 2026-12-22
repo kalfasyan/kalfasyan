@@ -221,7 +221,7 @@ Built a solid foundation in computing theory and educational information systems
 ## 📬 Contact
 
 🌱 I'm always interested to learn about how computer vision and AI can improve our lives.  
-💬 To reach out, send an email at kalfasyan[at]gmail[dot]com  
+💬 To reach out, send an email at kalfasyan[at]pm[dot]me  
 🔗 Check my [linktr.ee](https://linktr.ee/kalfasyan)  
   
 📚 Researcher profiles:  
