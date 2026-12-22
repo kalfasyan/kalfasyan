@@ -561,13 +561,13 @@
       .feature-shot:hover img { transform: scale(1.02); }
       .work .feature-caption { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--muted); }
       .badge-new { display: inline-block; margin-left: 0.5rem; padding: 0.1rem 0.5rem; border-radius: 999px; font: 500 0.68rem/1.5 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; vertical-align: middle; color: var(--accent); border: 1px solid currentColor; }
-      .showcase-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1rem; }
+      .showcase-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1rem; }
       .showcase { display: flex; flex-direction: column; }
       .showcase .shot { display: block; margin: -0.25rem 0 0.9rem; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: #0b1220; }
       .showcase .shot img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: top center; transition: transform 0.3s; }
       .showcase .shot:hover img { transform: scale(1.02); }
       .showcase p { flex: 1; font-size: 0.89rem; color: var(--text-2); line-height: 1.6; }
-      .showcase .link-row { margin-top: 0.6rem; }
+      .showcase .link-row { flex: none; margin-top: 0.6rem; }
       .repo { display: flex; flex-direction: column; color: inherit; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
       .repo:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--shadow-md); text-decoration: none; color: inherit; }
       .repo.featured { grid-row: span 2; background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 9%, var(--surface)) 0%, var(--surface) 60%); border-color: color-mix(in srgb, var(--accent) 30%, var(--border)); }
@@ -1514,10 +1514,23 @@
           <div class="section-head reveal" style="margin-top:3rem" id="open-source">
             <p class="kicker">Open source</p>
             <h2 class="section-title">More tools and demos</h2>
-            <p class="section-sub">Interactive viewers built on real imaging and open data, plus Python tools I maintain.</p>
+            <p class="section-sub">Interactive demos built on real models, imaging and open data, plus Python tools I maintain.</p>
           </div>
 
           <div class="showcase-grid">
+            <article class="card repo showcase reveal" id="fire-together">
+              <a class="shot" href="https://fire-together.vercel.app" target="_blank" rel="noopener noreferrer"><img src="images/fire_together.jpg" alt="Fire Together: attention lines carrying information from the words Eiffel Tower to the last word of a sentence inside GPT-2" width="1200" height="800" loading="lazy"></a>
+              <div class="repo-top">
+                <span class="repo-name"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-github"/></svg>fire-together</span>
+                <span class="stars" data-repo="kalfasyan/fire-together"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-star"/></svg><span>0</span></span>
+              </div>
+              <p>Watch real neurons light up inside GPT-2 and vision transformers, layer by layer. A guided lesson follows one sentence or image from input to answer, with every number computed by a short, readable NumPy forward pass.</p>
+              <ul class="tags"><li class="tag">Transformers</li><li class="tag">Interpretability</li><li class="tag">NumPy</li><li class="tag">FastAPI</li></ul>
+              <p class="link-row">
+                <a href="https://fire-together.vercel.app" target="_blank" rel="noopener noreferrer">Online demo<svg class="ico" aria-hidden="true"><use href="#i-ext"/></svg></a>
+                <a href="https://github.com/kalfasyan/fire-together" target="_blank" rel="noopener noreferrer"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-github"/></svg>kalfasyan/fire-together</a>
+              </p>
+            </article>
             <article class="card repo showcase reveal" id="spektrify">
               <a class="shot" href="https://spektrify.vercel.app" target="_blank" rel="noopener noreferrer"><img src="images/spektrify.jpg" alt="spektrify viewer showing one band of a hyperspectral cube, the channel strip and a pixel spectrum" width="1200" height="736" loading="lazy"></a>
               <div class="repo-top">
