@@ -55,8 +55,9 @@ A family of free, MIT-licensed household apps that run on **your own hardware**,
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://spektrify.vercel.app"><img src="images/spektrify.jpg" alt="spektrify viewer"></a><br><b><a href="https://github.com/kalfasyan/spektrify">spektrify</a></b> · browser viewer for multispectral and hyperspectral cubes: bands, spectra, 3D, preprocessing · <a href="https://spektrify.vercel.app">demo</a></td>
-<td width="50%" valign="top"><a href="https://kalfasyan.github.io/eu-civ/"><img src="images/eu_civ.jpg" alt="EU Civ map"></a><br><b><a href="https://github.com/kalfasyan/eu-civ">eu-civ</a></b> · Europe as a Civilization-style hex map from real public data (325 cities, Eurostat, ESA WorldCover) · <a href="https://kalfasyan.github.io/eu-civ/">live map</a></td>
+<td width="33%" valign="top"><a href="https://fire-together.vercel.app"><img src="images/fire_together.jpg" alt="Fire Together: attention inside GPT-2"></a><br><b><a href="https://github.com/kalfasyan/fire-together">fire-together</a></b> · watch real neurons light up inside GPT-2 and vision transformers, layer by layer, in a guided lesson · <a href="https://fire-together.vercel.app">demo</a></td>
+<td width="33%" valign="top"><a href="https://spektrify.vercel.app"><img src="images/spektrify.jpg" alt="spektrify viewer"></a><br><b><a href="https://github.com/kalfasyan/spektrify">spektrify</a></b> · browser viewer for multispectral and hyperspectral cubes: bands, spectra, 3D, preprocessing · <a href="https://spektrify.vercel.app">demo</a></td>
+<td width="33%" valign="top"><a href="https://kalfasyan.github.io/eu-civ/"><img src="images/eu_civ.jpg" alt="EU Civ map"></a><br><b><a href="https://github.com/kalfasyan/eu-civ">eu-civ</a></b> · Europe as a Civilization-style hex map from real public data (325 cities, Eurostat, ESA WorldCover) · <a href="https://kalfasyan.github.io/eu-civ/">live map</a></td>
 </tr>
 </table>
 
