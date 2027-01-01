@@ -2,7 +2,7 @@
 
 ### `<computer_vision_engineer />` · `<phd_researcher />` · `<mlops_enthusiast />`
 
-> *Teaching machines to see: from neurons, to insects, to satellites.*
+> *Teaching machines to sense: from neurons, to insects, to satellites.*
 > *11 years from research to production.*
 
 <p align="center">
