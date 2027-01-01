@@ -28,15 +28,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/kalfasyan" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalfasyan&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=5cc7e2&text_color=c0cbd2" alt="Top Languages" />
-  </a>
-  <a href="https://github.com/kalfasyan" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=kalfasyan&label=Profile+views&color=0a6c86&style=flat-square" alt="Profile views" />
-  </a>
-</p>
-
 ---
 
 ## 🧠 About Me
@@ -63,7 +54,7 @@ I'm a **computer vision engineer and PhD** with **11 years of experience** build
 
 <p align="center">
   <a href="https://skillicons.dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,docker,aws,linux,bash,go,svelte,tailwind,js,github,raspberrypi,kubernetes, tensorflow,mlflow,apachespark&theme=dark" height="60" alt="Tech icons" />
+    <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,docker,aws,linux,bash,go,svelte,tailwind,js,github,raspberrypi&theme=dark" height="60" alt="Tech icons" />
   </a>
 </p>
 
