@@ -2,9 +2,8 @@
 
 ### `<computer_vision_engineer />` · `<phd_researcher />` · `<mlops_enthusiast />`
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1000&color=0a6c86&center=true&vCenter=true&width=800&lines=Teaching+machines+to+see.;From+neurons+%E2%86%92+insects+%E2%86%92+satellites.;11+years+from+research+to+production." alt="Typing SVG" />
-</p>
+> *Teaching machines to see: from neurons, to insects, to satellites.*
+> *11 years from research to production.*
 
 <p align="center">
   <a href="https://kalfasyan.github.io" target="_blank"><img src="https://img.shields.io/badge/🌐_Portfolio-kalfasyan.github.io-0a6c86?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
@@ -15,17 +14,11 @@
   <a href="https://bsky.app/profile/kalfasyan.bsky.social" target="_blank"><img src="https://img.shields.io/badge/Bluesky-@kalfasyan-1185FE?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
 </p>
 
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <a href="https://github.com/kalfasyan" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api?username=kalfasyan&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=5cc7e2&icon_color=5cc7e2&text_color=c0cbd2" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/kalfasyan" target="_blank">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=kalfasyan&theme=radical&hide_border=true&bg=0d1117&ring=5cc7e2&fire=eba566&currStreakLabel=5cc7e2&sideLabels=c0cbd2&currStreakNum=c0cbd2&sideNum=c0cbd2" alt="Streak Stats" />
-  </a>
+  <img src="https://img.shields.io/github/stars/kalfasyan?label=Total%20Stars&style=flat-square&logo=github" alt="Total stars" />
+  <img src="https://img.shields.io/github/followers/kalfasyan?label=Followers&style=flat-square&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/repo-counts?username=kalfasyan&label=Public%20Repos&style=flat-square" alt="Public repos" />
+  <img src="https://img.shields.io/badge/Based_in-Leuven,%20Belgium-0a6c86?style=flat-square" alt="Location" />
 </p>
 
 ---
@@ -244,8 +237,6 @@ Computing theory and educational information systems
   <sub>Open to conversations about computer vision, AI, and how they can improve our lives 🌱</sub>
 </p>
 
----
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&color=5f6d77&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!+👋" alt="Thanks" />
+  <sub>Thanks for stopping by! 👋</sub>
 </p>
